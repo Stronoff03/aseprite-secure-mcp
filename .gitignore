@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Aseprite temp / undo history
+.aseprite_mcp/
+
+# Runtime keys, environment secrets, and logs
+*.key
+*.pem
+*.log
+.env
+.env.*
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
