@@ -81,10 +81,10 @@ python tests/test_v2.py
 
 ## Showcase (AI-Generated Pixel Art Examples)
 
-| Character | Idle | Attack | Death |
+| Character | Idle | Attack | Multi-Death Loop (12 Variants) |
 |---|:---:|:---:|:---:|
-| **Ember Ranger** *(48×32 Hero)* | <img src="assets/showcase/01_ember_ranger_idle.gif" width="144" alt="Ember Ranger Idle" /> | <img src="assets/showcase/01_ember_ranger_attack.gif" width="144" alt="Ember Ranger Attack" /> | <img src="assets/showcase/01_ember_ranger_death.gif" width="144" alt="Ember Ranger Death" /> |
-| **Crimson Dragon Ignis** *(96×64 Boss)* | <img src="assets/showcase/47_boss_ignis_dragon_idle.gif" width="192" alt="Crimson Dragon Ignis Idle" /> | <img src="assets/showcase/47_boss_ignis_dragon_attack.gif" width="192" alt="Crimson Dragon Ignis Attack" /> | <img src="assets/showcase/47_boss_ignis_dragon_death.gif" width="192" alt="Crimson Dragon Ignis Death" /> |
-| **Lich King Malakor** *(96×64 Boss)* | <img src="assets/showcase/48_boss_lich_king_idle.gif" width="192" alt="Lich King Malakor Idle" /> | <img src="assets/showcase/48_boss_lich_king_attack.gif" width="192" alt="Lich King Malakor Attack" /> | <img src="assets/showcase/48_boss_lich_king_death.gif" width="192" alt="Lich King Malakor Death" /> |
+| **Dread Knight** *(64×48 Elite)* | <img src="assets/showcase/44_dread_knight_idle.gif" width="160" alt="Dread Knight Idle" /> | <img src="assets/showcase/44_dread_knight_attack.gif" width="160" alt="Dread Knight Attack" /> | <img src="assets/showcase/44_dread_knight_hero_deaths_preview.gif" width="160" alt="Dread Knight Multi-Death Loop" /> |
+| **Crimson Dragon Ignis** *(96×64 Boss)* | <img src="assets/showcase/47_boss_ignis_dragon_idle.gif" width="192" alt="Crimson Dragon Ignis Idle" /> | <img src="assets/showcase/47_boss_ignis_dragon_attack.gif" width="192" alt="Crimson Dragon Ignis Attack" /> | <img src="assets/showcase/47_boss_ignis_dragon_hero_deaths_preview.gif" width="192" alt="Crimson Dragon Ignis Multi-Death Loop" /> |
+| **Lich King Malakor** *(96×64 Boss)* | <img src="assets/showcase/48_boss_lich_king_idle.gif" width="192" alt="Lich King Malakor Idle" /> | <img src="assets/showcase/48_boss_lich_king_attack.gif" width="192" alt="Lich King Malakor Attack" /> | <img src="assets/showcase/48_boss_lich_king_hero_deaths_preview.gif" width="192" alt="Lich King Malakor Multi-Death Loop" /> |
 
-> *All pixel art characters, attack animations, and death animations above were created through this MCP server using the **Gemini 4 Neo** model.*
+> *All pixel art characters, attack animations, and looping 12-variant death animations above were created through this MCP server using the **Gemini 4 Neo** model.*
